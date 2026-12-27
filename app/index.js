@@ -48,5 +48,5 @@ app.get("/", async (req, res) => {
 
 
 app.listen(APP_PORT, () => {
-  console.log(`Server is running at port ${APP_PORT}!`);
+  console.log(`Hello. Server is running at port ${APP_PORT}!`);
 });
