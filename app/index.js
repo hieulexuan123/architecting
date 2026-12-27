@@ -35,7 +35,7 @@ app.get("/", async (req, res) => {
       <h1 style='color: orange'>Welcome to AWS</h1>
       <h3>Container name: <span style='color: pink'>${containerName}</span></h3>
       <h3>Container's IP Address: <span style='color: pink'>${ip}</span></h3>
-      <h3>Application Versionnnnnn: <span style='color: coral'>V${version}</span></h3>
+      <h3>Architecting Application Versionnnnnn: <span style='color: coral'>V${version}</span></h3>
     <body>
     </html>
     `;
