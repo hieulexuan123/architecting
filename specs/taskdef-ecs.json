@@ -1,18 +1,18 @@
 {
-  "family": "lab14-td",
+  "family": "task-def-lab14",
   "networkMode": "awsvpc",
   "requiresCompatibilities": ["FARGATE"],
   "cpu": "256",
   "memory": "512",
-  "executionRoleArn": "arn:aws:iam::274595021951:role/ecs-task-execution-role",
+  "executionRoleArn": "arn:aws:iam::507720141592:role/ecsTaskExecutionRole",
   "runtimePlatform": {
     "cpuArchitecture": "ARM64",
     "operatingSystemFamily": "LINUX"
   },
   "containerDefinitions": [
     {
-      "name": "example",
-      "image": "<IMAGE1_NAME>",
+      "name": "demo",
+      "image": "<IMAGE_NAME>",
       "portMappings": [
         {
           "containerPort": 3001,
